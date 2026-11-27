@@ -9,8 +9,19 @@
 <style>
   * { box-sizing: border-box; }
   html, body { overflow-x: hidden; }
-  body { margin: 0; background: #fff; color: #000; font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", cursive; }
-  main { max-width: 36rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; text-align: center; }
+  body { margin: 0; color: #000; font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", cursive;
+         background-color: #ffd6ec;
+         background-image:
+           url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill='%23ff8fc8' transform='translate(30 34) rotate(-20)'%3E%3Cellipse cx='0' cy='10' rx='11' ry='9'/%3E%3Ccircle cx='-11' cy='-4' r='4.5'/%3E%3Ccircle cx='-4' cy='-11' r='4.5'/%3E%3Ccircle cx='5' cy='-11' r='4.5'/%3E%3Ccircle cx='12' cy='-4' r='4.5'/%3E%3C/g%3E%3Cpath fill='%23ff5fb0' transform='translate(128 46) rotate(12)' d='M0 6C-3-2-14-2-14 6c0 7 14 14 14 14s14-7 14-14c0-8-11-8-14 0z'/%3E%3Cpath fill='%23fff' opacity='.9' transform='translate(70 118)' d='M0-12L3-3L12 0L3 3L0 12L-3 3L-12 0L-3-3z'/%3E%3Cg fill='%23ffb3dc' transform='translate(150 140) rotate(25)'%3E%3Cellipse cx='0' cy='8' rx='8' ry='7'/%3E%3Ccircle cx='-8' cy='-3' r='3.4'/%3E%3Ccircle cx='-3' cy='-8' r='3.4'/%3E%3Ccircle cx='4' cy='-8' r='3.4'/%3E%3Ccircle cx='9' cy='-3' r='3.4'/%3E%3C/g%3E%3Cpath fill='%23ffc2e2' transform='translate(26 150) rotate(-15) scale(.7)' d='M0 6C-3-2-14-2-14 6c0 7 14 14 14 14s14-7 14-14c0-8-11-8-14 0z'/%3E%3Cpath fill='%23fff' opacity='.7' transform='translate(160 92) scale(.6)' d='M0-12L3-3L12 0L3 3L0 12L-3 3L-12 0L-3-3z'/%3E%3C/svg%3E"),
+           radial-gradient(circle at 20% 10%, #ffb8dd 0, transparent 40%),
+           radial-gradient(circle at 85% 70%, #ffc9f0 0, transparent 45%);
+         background-attachment: fixed;
+         animation: drift 40s linear infinite; }
+  @keyframes drift { from { background-position: 0 0, 0 0, 0 0; } to { background-position: 180px 180px, 0 0, 0 0; } }
+  @media (prefers-reduced-motion: reduce) { body, h1 { animation: none; } }
+  main { max-width: 36rem; margin: 1.5rem auto; padding: 1.5rem 1rem 3rem; text-align: center;
+         background: #fff; border: 4px dashed #ff66cc; border-radius: 22px; box-shadow: 0 0 0 8px #ffb3dc, 0 18px 40px rgba(255, 60, 150, .25); }
+  @media (max-width: 40rem) { main { margin: 1rem; } }
   h1 { font-size: 2.6rem; margin: .2rem 0; font-weight: normal; animation: wobble 2.4s ease-in-out infinite; }
   @keyframes wobble { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg) scale(1.05); } }
   .sub { margin: 0 0 1.2rem; font-size: 1.05rem; }
@@ -60,16 +71,20 @@
 
   <h2>thoughts from the backup server at 3am</h2>
   <ul class="sad">
-    <li>croissants are just bread who tried harder</li>
     <li>i uploaded 804 megabytes and then forgot who i was</li>
+    <li>the cat has never backed anything up and seems fine</li>
+    <li>the cat restores from sleep every morning with zero data loss</li>
     <li>the cloud is just someone else's computer. and someone else's computer is also tired</li>
     <li>google said rate limit exceeded and honestly. same</li>
     <li>a cat is just a backup of a loaf</li>
     <li>every hash mismatch is a little goodbye</li>
     <li>i encrypted my feelings. the password is on the drive. the drive is in the backup</li>
+    <li>somewhere a cat is pushing a glass off a table. the only honest work being done tonight</li>
     <li>soup is a sandwich that gave up</li>
+    <li>the cat does not know what a gigabyte is and is happier for it</li>
     <li>my cpu is fourteenth generation and so is the sadness</li>
     <li>a nap is a backup with no restore</li>
+    <li>nobody has ever asked the cat for a restore point</li>
     <li>the bed is pink. the bits do not match. the cat does not care</li>
   </ul>
 
