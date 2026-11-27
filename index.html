@@ -3,58 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Normandy Backup</title>
+<title>normandy backup</title>
 <meta name="description" content="Normandy Backup: a private, single-user tool that stores encrypted backups of one computer in its owner's own Google Drive.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg: #fff4f8; --ink: #2a1f1a; --pink: #f4a6c6; --muted: #7a6a62; --ok: #2f8f4e; --bad: #c0392b; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
-  main { max-width: 34rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
-  h1 { font: 2.2rem/1.1 Anton, Impact, sans-serif; letter-spacing: .02em; text-transform: uppercase; margin: 0 0 .25rem; }
-  .tagline { color: var(--muted); margin: 0 0 1.5rem; }
-  .meme { position: relative; margin: 0; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 30px rgba(120, 40, 80, .2); }
-  .meme img { display: block; width: 100%; height: auto; }
-  .cap { position: absolute; left: 0; right: 0; padding: 0 .75rem; text-align: center; color: #fff;
-         font: clamp(1.6rem, 7.5vw, 2.6rem)/1.05 Anton, Impact, sans-serif; text-transform: uppercase;
-         -webkit-text-stroke: 2px #000; paint-order: stroke fill; text-shadow: 0 3px 0 #000; }
-  .cap.top { top: .9rem; }
-  .cap.bottom { bottom: .9rem; }
-  .status { margin: 1.75rem 0; padding: 1rem 1.25rem; background: #fff; border: 2px dashed var(--pink); border-radius: 12px; }
-  .status h2 { font: 1.1rem Anton, Impact, sans-serif; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 .5rem; }
-  .status dl { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1rem; margin: 0; }
-  .status dt { color: var(--muted); }
-  .status dd { margin: 0; font-weight: 600; }
-  .bad { color: var(--bad); }
-  .ok { color: var(--ok); }
-  .fine { font-size: .9rem; color: var(--muted); }
-  a { color: #b03a74; }
+  html, body { overflow-x: hidden; }
+  body { margin: 0; background: #fff; color: #000; font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", cursive; }
+  main { max-width: 36rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; text-align: center; }
+  h1 { font-size: 2.6rem; margin: .2rem 0; font-weight: normal; animation: wobble 2.4s ease-in-out infinite; }
+  @keyframes wobble { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg) scale(1.05); } }
+  .sub { margin: 0 0 1.2rem; font-size: 1.05rem; }
+  .doge { position: relative; margin: 0 auto 2rem; }
+  .doge img { display: block; width: 100%; height: auto; border: 6px ridge #ff66cc; }
+  .w { position: absolute; font-size: clamp(1.1rem, 5vw, 1.7rem); white-space: nowrap; text-shadow: 1px 1px 0 #fff, -1px -1px 0 #fff; }
+  .scatter { line-height: 2.4; margin: 0 0 2rem; }
+  .scatter span { display: inline-block; margin: 0 .5rem; font-size: 1.2rem; }
+  h2 { font-weight: normal; font-size: 1.5rem; margin: 2.5rem 0 1rem; }
+  .sad { list-style: none; padding: 0; margin: 0; text-transform: lowercase; color: #555; }
+  .sad li { margin: 0 0 1.6rem; font-size: 1.05rem; letter-spacing: .03em; }
+  .sad li::before { content: "~ "; }
+  .ye { list-style: none; padding: 0; margin: 0; font-family: Impact, Anton, "Arial Black", sans-serif; text-transform: uppercase; }
+  .ye li { margin: 0 0 1rem; font-size: 1.35rem; line-height: 1.15; }
+  .disclaimer { font-size: .85rem; color: #888; margin-top: -.5rem; }
+  table { margin: 0 auto; border-collapse: collapse; text-align: left; }
+  td { padding: .25rem .6rem; border: 2px dotted #00b3b3; }
+  .fine { margin-top: 3rem; font-family: system-ui, sans-serif; font-size: .8rem; color: #888; }
+  a { color: #0000ee; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Normandy Backup</h1>
-  <p class="tagline">Enterprise-grade data protection. Cat-grade enthusiasm.</p>
+  <h1>normandy backup</h1>
+  <p class="sub" style="color:#ff00aa">wow. such backup. very safe (not yet)</p>
 
-  <figure class="meme">
-    <img src="backup.jpg" width="900" height="1200" alt="A brown and cream cat curled into a tight ball, fast asleep in a fluffy pink bed.">
-    <div class="cap top">Nightly backup status:</div>
-    <div class="cap bottom">Curled up. Not uploading.</div>
+  <figure class="doge">
+    <img src="backup.jpg" width="900" height="1200" alt="A brown and cream cat curled into a tight ball, asleep in a fluffy pink bed.">
+    <span class="w" style="top:6%;left:5%;color:#ff00ff;transform:rotate(-12deg)">wow</span>
+    <span class="w" style="top:14%;right:6%;color:#00c000;transform:rotate(8deg)">such backup</span>
+    <span class="w" style="top:44%;left:4%;color:#0055ff;transform:rotate(-6deg)">very sleep</span>
+    <span class="w" style="top:58%;right:5%;color:#ff6600;transform:rotate(10deg)">much encrypt</span>
+    <span class="w" style="bottom:12%;left:10%;color:#cc00cc;transform:rotate(4deg)">so curl</span>
+    <span class="w" style="bottom:4%;right:8%;color:#00aaaa;transform:rotate(-9deg)">no upload</span>
   </figure>
 
-  <section class="status">
-    <h2>System status</h2>
-    <dl>
-      <dt>Last successful backup</dt><dd class="bad">Never (we don't talk about it)</dd>
-      <dt>Google rate limit</dt><dd class="ok">Defeated</dd>
-      <dt>Hash mismatches</dt><dd class="bad">Yes. Every time. Different ones.</dd>
-      <dt>CPU</dt><dd>14th gen Intel, doing its best</dd>
-      <dt>Data encrypted</dt><dd class="ok">Always</dd>
-      <dt>Cat</dt><dd class="ok">Asleep, nominal</dd>
-    </dl>
-  </section>
+  <div class="scatter">
+    <span style="color:#ff0000;transform:rotate(-8deg)">many hash</span>
+    <span style="color:#00aa00;transform:rotate(6deg)">very mismatch</span>
+    <span style="color:#0000ff;transform:rotate(-3deg)">wow</span>
+    <span style="color:#ff8800;transform:rotate(11deg)">such rate limit</span>
+    <span style="color:#aa00ff;transform:rotate(-10deg)">much drive</span>
+    <span style="color:#00bbbb;transform:rotate(4deg)">amaze</span>
+    <span style="color:#ff00aa;transform:rotate(-5deg)">so 14th gen</span>
+    <span style="color:#888800;transform:rotate(9deg)">plz restore</span>
+  </div>
+
+  <h2>thoughts from the backup server at 3am</h2>
+  <ul class="sad">
+    <li>croissants are just bread who tried harder</li>
+    <li>i uploaded 804 megabytes and then forgot who i was</li>
+    <li>the cloud is just someone else's computer. and someone else's computer is also tired</li>
+    <li>google said rate limit exceeded and honestly. same</li>
+    <li>a cat is just a backup of a loaf</li>
+    <li>every hash mismatch is a little goodbye</li>
+    <li>i encrypted my feelings. the password is on the drive. the drive is in the backup</li>
+    <li>soup is a sandwich that gave up</li>
+    <li>my cpu is fourteenth generation and so is the sadness</li>
+    <li>a nap is a backup with no restore</li>
+    <li>the bed is pink. the bits do not match. the cat does not care</li>
+  </ul>
+
+  <h2>ye mode</h2>
+  <ul class="ye">
+    <li style="color:#000">I am the greatest backup of all time. I have never finished. That is the art.</li>
+    <li style="color:#c00">I don't do rate limits. Rate limits do me.</li>
+    <li style="color:#000">The cat is a genius and the cat knows it.</li>
+    <li style="color:#c00">I would like to apologize to no one.</li>
+    <li style="color:#000">Hash mismatch? I mismatch the hash.</li>
+    <li style="color:#c00">I put the pink bed in the cloud and the cloud said thank you.</li>
+  </ul>
+  <p class="disclaimer">(all made up. he never said any of this. it's just the energy)</p>
+
+  <h2>system status</h2>
+  <table>
+    <tr><td>last backup</td><td>never lol</td></tr>
+    <tr><td>google</td><td>defeated</td></tr>
+    <tr><td>hashes</td><td>vibing incorrectly</td></tr>
+    <tr><td>cpu</td><td>doing its best</td></tr>
+    <tr><td>cat</td><td>asleep, nominal</td></tr>
+  </table>
 
   <p class="fine">Normandy Backup is a private, single-user tool that stores encrypted backups of one computer in its owner's own Google Drive. It is not offered to the public. <a href="privacy.html">Privacy policy</a></p>
 </main>
