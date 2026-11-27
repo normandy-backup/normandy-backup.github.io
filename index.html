@@ -4,11 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Normandy Backup</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;color:#222;background:#fff}</style>
+<meta name="description" content="Normandy Backup: a private, single-user tool that stores encrypted backups of one computer in its owner's own Google Drive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #fff4f8; --ink: #2a1f1a; --pink: #f4a6c6; --muted: #7a6a62; --ok: #2f8f4e; --bad: #c0392b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 34rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  h1 { font: 2.2rem/1.1 Anton, Impact, sans-serif; letter-spacing: .02em; text-transform: uppercase; margin: 0 0 .25rem; }
+  .tagline { color: var(--muted); margin: 0 0 1.5rem; }
+  .meme { position: relative; margin: 0; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 30px rgba(120, 40, 80, .2); }
+  .meme img { display: block; width: 100%; height: auto; }
+  .cap { position: absolute; left: 0; right: 0; padding: 0 .75rem; text-align: center; color: #fff;
+         font: clamp(1.6rem, 7.5vw, 2.6rem)/1.05 Anton, Impact, sans-serif; text-transform: uppercase;
+         -webkit-text-stroke: 2px #000; paint-order: stroke fill; text-shadow: 0 3px 0 #000; }
+  .cap.top { top: .9rem; }
+  .cap.bottom { bottom: .9rem; }
+  .status { margin: 1.75rem 0; padding: 1rem 1.25rem; background: #fff; border: 2px dashed var(--pink); border-radius: 12px; }
+  .status h2 { font: 1.1rem Anton, Impact, sans-serif; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 .5rem; }
+  .status dl { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1rem; margin: 0; }
+  .status dt { color: var(--muted); }
+  .status dd { margin: 0; font-weight: 600; }
+  .bad { color: var(--bad); }
+  .ok { color: var(--ok); }
+  .fine { font-size: .9rem; color: var(--muted); }
+  a { color: #b03a74; }
+</style>
 </head>
 <body>
-<h1>Normandy Backup</h1>
-<p>Normandy Backup is a private, single-user tool that stores encrypted backups of one computer in its owner's own Google Drive. It is not offered to the public.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<main>
+  <h1>Normandy Backup</h1>
+  <p class="tagline">Enterprise-grade data protection. Cat-grade enthusiasm.</p>
+
+  <figure class="meme">
+    <img src="backup.jpg" width="900" height="1200" alt="A brown and cream cat curled into a tight ball, fast asleep in a fluffy pink bed.">
+    <div class="cap top">Nightly backup status:</div>
+    <div class="cap bottom">Curled up. Not uploading.</div>
+  </figure>
+
+  <section class="status">
+    <h2>System status</h2>
+    <dl>
+      <dt>Last successful backup</dt><dd class="bad">Never (we don't talk about it)</dd>
+      <dt>Google rate limit</dt><dd class="ok">Defeated</dd>
+      <dt>Hash mismatches</dt><dd class="bad">Yes. Every time. Different ones.</dd>
+      <dt>CPU</dt><dd>14th gen Intel, doing its best</dd>
+      <dt>Data encrypted</dt><dd class="ok">Always</dd>
+      <dt>Cat</dt><dd class="ok">Asleep, nominal</dd>
+    </dl>
+  </section>
+
+  <p class="fine">Normandy Backup is a private, single-user tool that stores encrypted backups of one computer in its owner's own Google Drive. It is not offered to the public. <a href="privacy.html">Privacy policy</a></p>
+</main>
 </body>
 </html>
